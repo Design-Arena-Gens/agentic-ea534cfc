@@ -1,0 +1,15 @@
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+html,body{padding:0;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;line-height:1.6}
+body{background:var(--bg,#0b0d12);color:var(--fg,#e6eaf2)}
+main{max-width:900px;margin:0 auto;padding:2rem}
+a{color:#7aa2f7;text-decoration:none}
+a:hover{text-decoration:underline}
+header{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:2rem}
+nav{display:flex;gap:.75rem;flex-wrap:wrap}
+.card{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:1rem}
+.chapters{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+footer{opacity:.7;margin-top:3rem;font-size:.9rem}
+pre{white-space:pre-wrap}
+hr{border:0;border-top:1px solid rgba(255,255,255,.12);margin:2rem 0}
+input[type="search"]{width:100%;padding:.75rem 1rem;border-radius:10px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.05);color:inherit}
